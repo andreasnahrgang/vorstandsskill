@@ -25,7 +25,18 @@ See the worked example: [`skills/vorstandsskill/assets/beispiel-executive-summar
 
 ## Install
 
-One command for every supported agent:
+This repository is **private**. Access is granted per partner on request, so ask the
+person who shared the skill with you for read access. Pin the version your agreement
+covers:
+
+```bash
+git clone --branch v1.0.0 https://github.com/andreasnahrgang/vorstandsskill.git ~/src/vorstandsskill
+```
+
+If you received the skill as a package instead of repository access, follow the
+installation sheet that came with it (checksum, extract, copy, symlink).
+
+One command for every supported agent (needs repository access):
 
 ```bash
 npx -y skills@latest add andreasnahrgang/vorstandsskill -g --skill 'vorstandsskill' \
