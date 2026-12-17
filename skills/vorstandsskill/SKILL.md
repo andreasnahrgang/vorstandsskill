@@ -115,6 +115,9 @@ Do not deliver without these.
 - The heart appears early and is referenced by the variants.
 - Every variant has: what it does + advantage + who uses it.
 - Sources are listed at the end.
+- The document fits the requested length. A named length ("one page", "half a page")
+  is a budget, not a hint, and a fact that a table already shows is not repeated in
+  prose.
 
 ### Phase 6 — Deliver
 

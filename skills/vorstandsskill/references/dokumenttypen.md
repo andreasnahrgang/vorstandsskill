@@ -55,6 +55,10 @@ Mixing types is the most common reason a management document feels wrong.
 4. "Which one do I need?" decision lines.
 5. Sources.
 
+When the request names a length ("one page", "half a page"), keep the table and the
+decision lines and drop the per-variant blocks. The table already carries the
+content; repeating it in prose is the usual reason these documents get too long.
+
 ### 2.5 Partner guide
 
 1. What the product does and what the customer buys.
@@ -81,6 +85,10 @@ Mixing types is the most common reason a management document feels wrong.
 ## 3. Length discipline
 
 - Plain Executive Summary: 800–1,400 words. If it is longer, split it.
+- A named length is the budget, not a hint: one page is roughly 40 lines or 350
+  words, half a page roughly 20 lines. Anything beyond that needs a reason the
+  reader asked for.
+- Say a fact once. If a table already shows it, the prose may not repeat it.
 - Every section: at most one screen of text.
 - If a section needs more than five bullets, the section needs a table or a rewrite.
 
