@@ -1,0 +1,12 @@
+vorstandsskill
+Copyright 2026 Deutsches Forschungszentrum für Künstliche Intelligenz GmbH (DFKI),
+Forschungsbereich Data Science and its Applications.
+
+This product includes software developed at DFKI and is licensed under the
+Apache License, Version 2.0. See LICENSE.
+
+The method used by this skill (management documents built from verified
+repository facts in plain language) comes from the documentation practice of the
+Privacy Guardrail Enterprise project.
+
+This skill contains no third-party code and no third-party assets.
