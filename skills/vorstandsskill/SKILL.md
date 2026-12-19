@@ -21,6 +21,7 @@ busy reader gets the point in the first five lines and can check every claim aft
 | C4 | Users and why they buy | Who can use it, why, what they gain |
 | C5 | Confidentiality / offline operation | Why the data never leaves, and what that means for works councils and audits |
 | C6 | Evidence discipline | Every number, date and status points at a source file |
+| C7 | Plain-language graphics | An SVG diagram that explains a flow or the product family in the document's own style |
 
 ## Non-negotiables
 
@@ -94,6 +95,21 @@ Apply `references/sprachregeln.md`. The core rules:
 - one analogy per section, then drop it
 - numbers that fit a human scale: "more than 1,600 automated tests", not "1,648 tests"
 
+### Phase 4b — Add graphics only where they replace prose
+
+A graphic is worth it when it shows a **flow** (what happens to a text, step by step) or an
+**overview** (the product family and its variants). It follows the same rules as the text:
+
+- One diagram per idea: one flow graphic and, for a product document, one family overview.
+- Labels in the document's language and plain style; no English labels in a German document.
+- Use the document's own palette and typography, so the graphic looks like part of it.
+- Every element carries a fact from the fact sheet; no invented numbers or steps.
+- Keep the SVG self-contained and readable at page width (no text overflowing its shape).
+- Embed it in Markdown as `![what the graphic shows](name.svg)`: the alt text doubles as the
+  caption and is the accessibility text.
+- For a PDF, inline the SVG into the rendered HTML inside a `<figure>` per image instead of
+  linking it; otherwise the diagram is missing from the PDF.
+
 ### Phase 5 — Run the three checks
 
 Do not deliver without these.
@@ -114,6 +130,8 @@ Do not deliver without these.
 - The first five lines already carry the point.
 - The heart appears early and is referenced by the variants.
 - Every variant has: what it does + advantage + who uses it.
+- Every graphic has alt text, uses the document's language and style, and appears in the PDF
+  (inline SVG), not only in the Markdown.
 - Sources are listed at the end.
 - The document fits the requested length. A named length ("one page", "half a page")
   is a budget, not a hint, and a fact that a table already shows is not repeated in
@@ -137,6 +155,8 @@ Do not deliver without these.
 | Repeat the claim matrix wording | Translate the fact into the reader's language |
 | Hide a limit with a disclaimer paragraph | Narrow the claim so the limit never applies |
 | Write "ready", "certified", "compliant", "100 %" | Use the status vocabulary from Phase 1 |
+| Add a decorative or stock graphic | One explanatory diagram per idea, in the document's own style |
+| Label a graphic in English inside a German document | Label it in the document's language |
 
 ## Bundled resources
 
