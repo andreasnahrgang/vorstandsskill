@@ -69,6 +69,19 @@
         "Die Prüfung nach dem Rollout ist ein eigener Schritt mit Dokumentationspflicht",
         "Keine erfundenen Befehle oder Werte, die nicht in den Fakten stehen"
       ]
+    },
+    {
+      "id": 6,
+      "prompt": "Erstelle eine kurze Executive Summary mit einer Grafik im gleichen Stil wie das Dokument: Die Grafik soll den Anonymisierungs-Ablauf am Beispiel eines Firmengeheimnisses erklären.\n\nFakten:\n- Mitarbeitende fügen einen Text mit einer Vertragsnummer in eine KI ein.\n- Die Erweiterung prüft den Text lokal auf dem Rechner.\n- Firmen-Regeln der Company Secrets erkennen die Vertragsnummer und ersetzen sie durch [SECRET_1].\n- Die KI sieht nur den Platzhalter; die Antwort wird lokal zurückübersetzt.\nSchreibe das Dokument als Markdown-Datei in diesem Arbeitsverzeichnis.",
+      "expected_output": "Eine Markdown-Datei mit kurzer Executive Summary und mindestens einer eingebetteten SVG-Grafik zum Ablauf, im Stil des Dokuments, mit Alt-Text als Bildunterschrift.",
+      "files": [],
+      "expectations": [
+        "Die Grafik zeigt einen Ablauf (mindestens drei Schritte) und ist nicht bloß dekorativ",
+        "Alle Beschriftungen der Grafik sind in der Dokumentsprache und in einfacher Sprache",
+        "Die Grafik nutzt nur Fakten aus der Faktenliste, keine erfundenen Zahlen oder Schritte",
+        "Die Grafik ist als SVG eingebettet und hat einen Alt-Text bzw. eine Bildunterschrift",
+        "Die SVG-Beschriftungen passen in ihre Formen (kein Textüberlauf)"
+      ]
     }
   ]
 }

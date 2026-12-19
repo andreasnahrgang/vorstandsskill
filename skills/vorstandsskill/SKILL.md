@@ -105,6 +105,8 @@ A graphic is worth it when it shows a **flow** (what happens to a text, step by 
 - Use the document's own palette and typography, so the graphic looks like part of it.
 - Every element carries a fact from the fact sheet; no invented numbers or steps.
 - Keep the SVG self-contained and readable at page width (no text overflowing its shape).
+- Before delivering, run `node scripts/check-svg-labels.mjs <file.svg>` from this skill's
+  directory: it estimates text widths and fails on labels that overflow their shape.
 - Embed it in Markdown as `![what the graphic shows](name.svg)`: the alt text doubles as the
   caption and is the accessibility text.
 - For a PDF, inline the SVG into the rendered HTML inside a `<figure>` per image instead of
