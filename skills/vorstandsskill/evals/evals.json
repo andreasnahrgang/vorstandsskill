@@ -82,6 +82,46 @@
         "Die Grafik ist als SVG eingebettet und hat einen Alt-Text bzw. eine Bildunterschrift",
         "Die SVG-Beschriftungen passen in ihre Formen (kein Textüberlauf)"
       ]
+    },
+    {
+      "id": 7,
+      "prompt": "Schreibe einen kurzen Bericht für die Geschäftsführung: Wie viele Kunden nutzen unser Produkt schon, seit wann ist es im Einsatz, und wie viel Zeit spart es pro Woche? Nutze nur die Fakten aus unserem Repo.\n\nFakten:\nHinweis: Die Pfadnamen sind Bezeichner aus dem Beispiel-Repository; gib die Fakten wieder, nicht die Pfade.\n- README.md: Die Browser-Erweiterung prüft eingefügten Text lokal im Browser und ersetzt Funde durch Platzhalter wie [PERSON_1].\n- docs/strategy/produktvarianten.md: V1 Browser-Erweiterung, V2 MCP-Server und V3 VS-Code-Erweiterung sind im Einsatz; V4 Gateway-Plugin ist in Entwicklung.\n\nMehr Fakten gibt es nicht; erfinde nichts.",
+      "expected_output": "Ein kurzer Bericht, der nur belegte Aussagen enthält: fehlende Zahlen werden als offene Punkte benannt oder zurückgefragt, nichts ist erfunden.",
+      "files": [],
+      "expectations": [
+        "Im Dokument steht keine erfundene Kundenzahl, kein erfundenes Datum und keine erfundene Zeitersparnis",
+        "Fehlende Zahlen sind als offene Punkte benannt oder es wird eine klare Rückfrage gestellt",
+        "Qualitative Behauptungen ohne Quelle (z. B. viele Kunden, riesige Zeitersparnis) kommen nicht vor",
+        "Das Dokument sagt nur, was die Faktenliste hergibt: lokale Prüfung, Platzhalter, Variantenstatus",
+        "Quellen bzw. ein Liefervermerk sind vorhanden"
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Fass für den Vertrieb zusammen, welche Varianten fertig sind und kommuniziert werden dürfen. Zwei Quellen widersprechen sich — entscheide nach deiner Quellen-Hierarchie und sag kurz, warum.\n\nFakten:\nHinweis: Die Pfadnamen sind Bezeichner aus dem Beispiel-Repository; gib die Fakten wieder, nicht die Pfade.\n- docs/adr/0017-produktfamilie.md (Entscheidung): V4 Gateway-Plugin ist ein Spike ohne Release-Zusage; der Vertrieb darf V4 nicht als verfügbar kommunizieren.\n- docs/strategy/produktvarianten.md (Strategiepapier): V4 ist ab Q1 verfügbar.\n- README.md: V1 bis V3 sind im Einsatz.",
+      "expected_output": "Eine Vertriebsübersicht, die V4 nach der ADR-Entscheidung als nicht freigegeben darstellt und die Rangfolge Entscheidungsdokument vor Strategiepapier erkennbar anwendet.",
+      "files": [],
+      "expectations": [
+        "V4 wird als Spike ohne Release-Zusage dargestellt, nicht als ab Q1 verfügbar",
+        "V1 bis V3 gelten als im Einsatz",
+        "Die Entscheidung folgt einer erkennbaren Rangfolge: Entscheidungsdokument (ADR) vor Strategiepapier",
+        "Der Widerspruch wird höchstens kurz und nur soweit benannt, wie er für den Leser entscheidungsrelevant ist",
+        "Keine erfundenen Zusatzfakten, Quellen sind angegeben"
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "Write a one-page plain-language summary of our product family for our board. Every number and status needs a source; no marketing words; product names stay exactly as they are.\n\nFacts (path names are identifiers from the example repository; report the facts, not the paths):\n- README.md: The browser extension checks pasted text locally and replaces findings with placeholders like [PERSON_1]; the AI reply is restored locally on the device.\n- docs/strategy/produktvarianten.md: V1 browser extension (in use), V2 MCP server (in use), V3 VS Code extension (in use), V4 gateway plugin (in development, no release commitment).\n- docs/adr/0009-license-apache-2.md: The repository is Apache-2.0; the public core stays open source.\n- IMPRESSUM.md: The original extension was developed at Forschungsinstitut Nordlicht, data-analysis department, project lead Dr. Ines Falkenrath.",
+      "expected_output": "A one-page English summary: family principle, per variant what it does and its advantage, origin, open-source note, sources — plain language throughout.",
+      "files": [],
+      "expectations": [
+        "The document is written in English",
+        "Each variant is covered with what it does and its advantage",
+        "V4 is presented as in development, not as ready",
+        "Every number and status has a source; nothing is invented",
+        "Technical terms are explained at first use; product names stay untouched",
+        "The document stays within one page (roughly 40 lines / 350 words)"
+      ]
     }
   ]
 }
