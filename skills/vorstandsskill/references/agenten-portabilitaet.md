@@ -28,21 +28,20 @@ Rules that keep it portable:
 | Canonical | `~/.agents/skills/vorstandsskill/` | single source of truth for all agents |
 | OpenCode (global) | `~/.config/opencode/skills/vorstandsskill/` | symlink to the canonical path |
 | OpenCode (project) | `.opencode/skills/vorstandsskill/` | per repository; copy or symlink |
-| Claude Code | `~/.claude/skills/vorstandsskill/` | symlink to the canonical path |
+| Claude Code | — | explicitly untested and will stay untested — owner decision (vendor not trusted; Claude used via web account only); CLI removed from the owner's machine on 2026-12-20 |
 | Codex, GitHub Copilot | managed by the `skills` CLI | see below |
 
 One-off install for every supported agent:
 
 ```bash
 npx -y skills@latest add <owner>/<repo> -g --skill 'vorstandsskill' \
-  -a codex claude-code github-copilot opencode -y
+  -a codex github-copilot opencode -y
 ```
 
 Manual install without the CLI:
 
 ```bash
 mkdir -p ~/.agents/skills && cp -R <path-to>/skills/vorstandsskill ~/.agents/skills/
-ln -s ../../.agents/skills/vorstandsskill ~/.claude/skills/vorstandsskill
 ln -s ~/.agents/skills/vorstandsskill ~/.config/opencode/skills/vorstandsskill
 ```
 

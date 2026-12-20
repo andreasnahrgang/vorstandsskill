@@ -41,7 +41,7 @@ One command for every supported agent (needs repository access):
 
 ```bash
 npx -y skills@latest add andreasnahrgang/vorstandsskill -g --skill 'vorstandsskill' \
-  -a codex claude-code github-copilot opencode -y
+  -a codex github-copilot opencode -y
 ```
 
 Or manually:
@@ -49,7 +49,6 @@ Or manually:
 ```bash
 mkdir -p ~/.agents/skills
 cp -R skills/vorstandsskill ~/.agents/skills/
-ln -s ../../.agents/skills/vorstandsskill ~/.claude/skills/vorstandsskill
 ln -s ~/.agents/skills/vorstandsskill ~/.config/opencode/skills/vorstandsskill
 ```
 
@@ -98,9 +97,10 @@ skills/vorstandsskill/
 ```
 
 The core is instructions plus references and needs no tools, no network, no binaries — it
-behaves identically in OpenCode, Claude Code, Codex, GitHub Copilot and any agent that reads
-`SKILL.md`. Two optional Node scripts add mechanical label and output checks; without Node,
-the skill degrades gracefully.
+runs in any agent that reads `SKILL.md`; tested in OpenCode. Claude Code is explicitly
+untested and will stay untested — owner decision (the vendor is not trusted; Claude is used
+via web account only). Two optional Node scripts add mechanical label and output checks;
+without Node, the skill degrades gracefully.
 
 ## Evals
 
@@ -133,3 +133,4 @@ roadmap states. The bundled example uses a fictional product.
 - **0.1.0** — initial release: SKILL.md, four references, one worked example, five evals.
 - **0.2.0** — plain-language SVG graphics (Phase 4b), `scripts/check-svg-labels.mjs`, sixth eval (graphics).
 - **1.0.0** — 2026-12-20: consistency fixes (tool-free core, optional Node scripts), `scripts/check-output.mjs`, three adversarial evals (missing facts, conflicting sources, English request), trigger-eval set, English jargon table, decision-memo document type, CI workflow. First partner-ready release.
+- **Unreleased** — Claude Code marked explicitly untested and Claude-specific install paths removed (owner decision: vendor not trusted, Claude used via web account only; CLI removed from the owner's machine on 2026-12-20).
