@@ -29,7 +29,11 @@ fewer words per fact and a clear order.
 ## 3. Words that must not appear unexplained
 
 Explain at first use, then use the short form. Product names are exempt — never translate or
-explain a product name.
+explain a product name. Abbreviations, protocol names and licence names (MCP, HTTPS, Apache-2.0,
+MIT …) count as technical terms too: unfold or briefly gloss them at first mention ("MCP — a
+plug standard that lets programs talk to AI tools", "Apache-2.0 — a licence that lets others
+use and share the code"). Describing the thing around the term is not enough; the term itself
+must be explained.
 
 | Instead of | Write | Note |
 |---|---|---|
