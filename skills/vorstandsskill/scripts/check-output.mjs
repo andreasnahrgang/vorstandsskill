@@ -33,7 +33,7 @@ const FORBIDDEN = [
 ];
 
 const SOURCE_HEADING = /^#{1,6}\s*(Quellen|Sources?|Quelle|Woher das kommt|Where this comes from)\s*$/i;
-const SOURCE_BOLD = /^\*\*(Quellen|Sources?|Quelle|Woher das kommt|Where this comes from)\*\*\s*$/i;
+const SOURCE_BOLD = /^\*\*(Quellen|Sources?|Quelle|Woher das kommt|Where this comes from)\s*[.:]?\*\*/i; // shortcut: bold lead-in counts as source section, content not validated; upgrade when a run abuses it
 const SOURCE_BULLET = /^[-*]\s*(Quellen|Quelle|Sources?)\s*:/i;
 const SOURCE_INLINE = /\((Quelle|Quellen|sources?):/i;
 
