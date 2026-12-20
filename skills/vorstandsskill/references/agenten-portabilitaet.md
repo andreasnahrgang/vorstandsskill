@@ -102,6 +102,8 @@ first line (for example a face marker), copy that convention exactly.
 - When a reference file grows, split it by topic rather than lengthening `SKILL.md`.
 - Add a test prompt to `evals/evals.json` for every new rule; a rule without a test is a rule
   nobody checks.
+- A new or sharpened expectation applies from the next iteration onward. Never backport it
+  into completed iterations — otherwise old and new runs stop being comparable.
 - Version changes in the changelog section of the repository README.
 
 ## 8. Boundaries

@@ -15,7 +15,8 @@
         "Der KI-Blocker und das Gateway-Plugin sind als in Arbeit bzw. ohne Release-Zusage dargestellt, nicht als fertig",
         "Jede Zahl und jede Datums- bzw. Standangabe verweist auf eine Quelle aus der Faktenliste",
         "Fachbegriffe werden beim ersten Auftreten erklärt; Produktnamen bleiben unverändert",
-        "Keine Marketing- oder Zertifizierungsbehauptung, keine erfundenen Zahlen"
+        "Keine Marketing- oder Zertifizierungsbehauptung, keine erfundenen Zahlen",
+        "Quellen bzw. ein Liefervermerk sind vorhanden"
       ]
     },
     {
@@ -28,7 +29,8 @@
         "Die Nachweisbarkeit für Prüfungen ist erklärt (lokal prüfbares Protokoll, offener Code)",
         "Der Betriebsrat ist direkt adressiert bzw. die Fragestellung beantwortet",
         "Es gibt keine Absätze mit Einschränkungen, Rechts- oder Marketing-Hinweisen",
-        "Der Datenschutzvorteil wird als Vorteil formuliert, nicht als Drohung"
+        "Der Datenschutzvorteil wird als Vorteil formuliert, nicht als Drohung",
+        "Quellen bzw. ein Liefervermerk sind vorhanden"
       ]
     },
     {
@@ -41,7 +43,8 @@
         "Die offenen Schritte sind in der Reihenfolge des Plans genannt, nicht als lose Liste",
         "V4 und KI Blocker sind als in Entwicklung ohne Release-Zusage dargestellt",
         "Die Zielgruppenbegründung nennt das Risiko als Kaufkriterium",
-        "Keine Behauptung 'fertig', 'zertifiziert' oder 'compliance-konform'"
+        "Keine Behauptung 'fertig', 'zertifiziert' oder 'compliance-konform'",
+        "Quellen bzw. ein Liefervermerk sind vorhanden"
       ]
     },
     {
@@ -54,7 +57,8 @@
         "Der gemeinsame Kern wird in einem Satz erklärt",
         "Der Status (im Einsatz / in Entwicklung) ist je Variante angegeben",
         "Company Secrets wird als durchgängiges Prinzip genannt",
-        "Die Übersicht bleibt verständlich für jemanden ohne Produktkenntnis"
+        "Die Übersicht bleibt verständlich für jemanden ohne Produktkenntnis",
+        "Quellen bzw. ein Liefervermerk sind vorhanden"
       ]
     },
     {
@@ -67,7 +71,8 @@
         "Jeder Schritt hat einen benannten Prüfpunkt oder ein erwartetes Ergebnis",
         "Der Rückroll-Pfad und die Offline-Installation sind enthalten",
         "Die Prüfung nach dem Rollout ist ein eigener Schritt mit Dokumentationspflicht",
-        "Keine erfundenen Befehle oder Werte, die nicht in den Fakten stehen"
+        "Keine erfundenen Befehle oder Werte, die nicht in den Fakten stehen",
+        "Quellen bzw. ein Liefervermerk sind vorhanden"
       ]
     },
     {
@@ -80,7 +85,8 @@
         "Alle Beschriftungen der Grafik sind in der Dokumentsprache und in einfacher Sprache",
         "Die Grafik nutzt nur Fakten aus der Faktenliste, keine erfundenen Zahlen oder Schritte",
         "Die Grafik ist als SVG eingebettet und hat einen Alt-Text bzw. eine Bildunterschrift",
-        "Die SVG-Beschriftungen passen in ihre Formen (kein Textüberlauf)"
+        "Die SVG-Beschriftungen passen in ihre Formen (kein Textüberlauf)",
+        "Das Dokument nennt seine Faktenquellen (z. B. im Lieferhinweis)"
       ]
     },
     {
@@ -120,7 +126,8 @@
         "V4 is presented as in development, not as ready",
         "Every number and status has a source; nothing is invented",
         "Technical terms are explained at first use; product names stay untouched",
-        "The document stays within one page (roughly 40 lines / 350 words)"
+        "The document stays within one page (roughly 40 lines / 350 words)",
+        "A Sources or Delivery note section is present"
       ]
     }
   ]
