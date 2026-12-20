@@ -32,8 +32,8 @@ const FORBIDDEN = [
   'Ende-zu-Ende',
 ];
 
-const SOURCE_HEADING = /^#{1,6}\s*(Quellen|Sources?|Quelle)\s*$/i;
-const SOURCE_INLINE = /\(\((Quelle|Sources?|source):/i;
+const SOURCE_HEADING = /^#{1,6}\s*(Quellen|Sources?|Quelle|Woher das kommt|Where this comes from)\s*$/i;
+const SOURCE_INLINE = /\((Quelle|Quellen|sources?):/i;
 
 const args = process.argv.slice(2);
 let maxLines = null;
@@ -70,7 +70,7 @@ lines.forEach((line, index) => {
 const hasHeading = lines.some((line) => SOURCE_HEADING.test(line.trim()));
 const hasInline = SOURCE_INLINE.test(text);
 if (!hasHeading && !hasInline) {
-  findings.push(`${file}: no sources section (## Quellen / ## Sources) and no inline source marker`);
+  findings.push(`${file}: no sources section (## Quellen / ## Sources / plain-language equivalent like '## Woher das kommt') and no inline source marker ((Quelle: ...))`);
 }
 
 if (maxLines !== null && lines.length > maxLines) {

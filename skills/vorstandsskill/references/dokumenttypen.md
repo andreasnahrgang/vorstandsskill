@@ -87,7 +87,7 @@ content; repeating it in prose is the usual reason these documents get too long.
 
 1. Die Frage in den Worten des Lesers, mit Entscheidungstermin.
 2. Zwei bis drei Optionen: je was sie bedeuten, was sie kosten, Vorteil, Nachteil.
-3. Empfehlung mit einstellig Begründung (ein Absatz).
+3. Empfehlung mit kurzer Begründung (ein Absatz).
 4. Größtes Risiko der Empfehlung und wie es begrenzt wird.
 5. Was genau der Eigentümer entscheiden muss (Ja/Nein-Formulierung).
 6. Quellen.
