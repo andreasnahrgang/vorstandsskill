@@ -1,6 +1,6 @@
 ---
 name: vorstandsskill
-description: Write board-level, customer-facing and technical management documents (Executive Summaries, CEO/CTO briefs, product-variant overviews, partner guides, worksheets, one-pagers) from a repository's verified facts, in plain language a non-expert can follow. Use this skill whenever someone asks for an "Executive Summary", "Vorstandsbericht", "Zusammenfassung für die Geschäftsführung", "erklär das Produkt für einen Kunden", "was kann jede Produktvariante", "Partner-Leitfaden", a board brief, a CEO one-pager, a CTO summary, or a document a 12-year-old could read about a technical product. Also use it when every statement in a document must be traceable to a source in the repo, when product names must stay untouched while everything around them is plain language, or when a product family needs one spine (the "heart", e.g. company secrets / intellectual property) that carries the whole document.
+description: Write board-level, customer-facing and technical management documents (Executive Summaries, CEO/CTO briefs, product-variant overviews, partner guides, worksheets, one-pagers) from a repository's verified facts, in plain language a non-expert can follow. Use this skill whenever someone asks for an "Executive Summary", "Vorstandsbericht", "Zusammenfassung für die Geschäftsführung", "erklär das Produkt für einen Kunden", "was kann jede Produktvariante", "Partner-Leitfaden", a board brief, a CEO one-pager, a CTO summary, or a document a 12-year-old could read about a technical product. Also use it when every statement in a document must be traceable to a source in the repo, when product names must stay untouched while everything around them is plain language, or when a product family needs one spine (the "heart", e.g. company secrets / intellectual property) that carries the whole document. Also use it when a document needs one explanatory graphic per idea — "erklär das mit einer Grafik", "Diagramm für die Vertriebsunterlage", "add a simple diagram", "SVG in the document's own style".
 ---
 
 # Vorstandsskill
@@ -145,6 +145,7 @@ Do not deliver without these.
 - Write in the language the user asked for; if they did not say, use the language of the source material.
 - Keep product names untouched in every language.
 - End with a short delivery note: which sources were used, which facts are still open, which sections are deliberately omitted and why.
+- If the environment provides a PDF tool (for example a PDF MCP server), use it to render the Markdown; otherwise deliver Markdown only.
 
 ## Anti-patterns
 
@@ -171,6 +172,5 @@ Do not deliver without these.
 | `assets/beispiel-executive-summary.md` | For the shape of a finished plain-language Executive Summary (fictional example) |
 | `evals/evals.json` | When testing or extending the skill |
 
-The skill needs no tools, no network and no binaries: it is instructions plus references.
-Read the files directly; every step works the same in OpenCode, Claude Code, Codex and any
+The core of the skill needs no tools, no network and no binaries: it is instructions plus references. Two optional Node scripts (`scripts/check-svg-labels.mjs`, `scripts/check-output.mjs`) add mechanical checks; when Node is absent, skip them and check by eye. Read the files directly; every step works the same in OpenCode, Claude Code, Codex and any
 agent that supports `SKILL.md`.

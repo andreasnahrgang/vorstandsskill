@@ -14,6 +14,7 @@ Mixing types is the most common reason a management document feels wrong.
 | **Partner guide** | partners doing the work | 3–6 pages | what you sell → what you do → checklist → support | see 2.5 |
 | **Worksheet / workshop** | the team executing the change | 2–4 pages | question → why it matters → expected answer → who decides | see 2.6 |
 | **One-pager / FAQ** | single decision, single page | 1 page | question → short answer → detail → source | see 2.7 |
+| **Decision memo / Entscheidungsvorlage** | owner, management | 1–2 pages | question → options → recommendation → risk | see 2.8 |
 
 ## 2. Section plans
 
@@ -82,6 +83,15 @@ content; repeating it in prose is the usual reason these documents get too long.
 3. Detail with one example.
 4. Source.
 
+### 2.8 Decision memo / Entscheidungsvorlage
+
+1. Die Frage in den Worten des Lesers, mit Entscheidungstermin.
+2. Zwei bis drei Optionen: je was sie bedeuten, was sie kosten, Vorteil, Nachteil.
+3. Empfehlung mit einstellig Begründung (ein Absatz).
+4. Größtes Risiko der Empfehlung und wie es begrenzt wird.
+5. Was genau der Eigentümer entscheiden muss (Ja/Nein-Formulierung).
+6. Quellen.
+
 ## 3. Length discipline
 
 - Plain Executive Summary: 800–1,400 words. If it is longer, split it.
@@ -101,6 +111,7 @@ content; repeating it in prose is the usual reason these documents get too long.
 | CTO | Precise, evidence-first, status explicit |
 | Partner guide | Instructional, step-shaped, reproducible |
 | Worksheet | Question-led, neutral, decision-oriented |
+| Decision memo | Neutral, options first, recommendation explicit |
 
 ## 5. Multi-product families
 

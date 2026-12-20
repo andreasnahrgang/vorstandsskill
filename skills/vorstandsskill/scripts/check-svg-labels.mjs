@@ -10,6 +10,7 @@ import fs from 'node:fs';
 
 const CHAR_WIDTH = 0.58; // conservative average glyph width in em
 const PADDING = 6;
+// shortcut: rotation/transform and non-rect shapes are not modeled; upgrade when graphics use them
 
 function attr(tag, name, fallback) {
   const match = tag.match(new RegExp(`${name}="([^"]+)"`));
@@ -34,10 +35,7 @@ function check(file) {
   }));
 
   const warnings = [];
-  for (const match of svg.matchAll(/<text\b([^>]*)>([^<]*)<\/text>/g)) {
-    const tag = `<text${match[1]}>`;
-    const label = (match[2] ?? '').trim();
-    if (!label) continue;
+  const report = (tag, label) => {
     const x = num(tag, 'x', 0);
     const y = num(tag, 'y', 0);
     const size = num(tag, 'font-size', 14);
@@ -54,6 +52,26 @@ function check(file) {
       }
     } else if (viewWidth > 0 && (left < 0 || right > viewWidth)) {
       warnings.push(`${file}: "${label}" (~${Math.round(width)}px) exceeds the ${viewWidth}px canvas`);
+    }
+  };
+
+  for (const match of svg.matchAll(/<text\b([^>]*)>([\s\S]*?)<\/text>/g)) {
+    const textTag = `<text${match[1]}>`;
+    const body = match[2] ?? '';
+    const spans = [...body.matchAll(/<tspan\b([^>]*)>([^<]*)<\/tspan>/g)];
+    if (spans.length > 0) {
+      for (const span of spans) {
+        const spanTag = `<tspan${span[1]}>`;
+        const label = (span[2] ?? '').trim();
+        if (!label) continue;
+        // inherit attributes from <text> when the tspan does not set them
+        const inherited = `${spanTag.slice(0, -1)} ${textTag}`;
+        report(inherited, label);
+      }
+    } else {
+      const label = body.trim();
+      if (!label) continue;
+      report(textTag, label);
     }
   }
   return warnings;

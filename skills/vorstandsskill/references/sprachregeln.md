@@ -44,6 +44,21 @@ explain a product name.
 | Telemetrie | "counting events without the content" | |
 | Embedding / Vektor | omit entirely | not needed for the reader |
 
+English jargon table (use when the document language is English):
+
+| Instead of | Write | Note |
+|---|---|---|
+| PII | "personal details: names, addresses, phone numbers, customer numbers" | then "personal details" |
+| encryption | "a lock only the owner can open" | |
+| checksum / hash chain | "a tamper-evident seal: each record carries the seal of the one before it" | |
+| policy | "the rules the company sets for everyone" | |
+| managed deployment | "the company pushes the settings to every computer" | |
+| placeholder | "a stand-in like `[PERSON_1]`" | keep the example, drop the term |
+| fail-closed | "the paste is refused instead of silently sent" | |
+| schema | "the fixed shape the data must have" | |
+| telemetry | "counting events without the content" | |
+| embedding / vector | omit entirely | not needed for the reader |
+
 Never use these words in a management document: "revolutionary", "enterprise-grade",
 "seamless", "next-generation", "revolutionary", "state-of-the-art", "synergy", "leverage"
 (as a verb), "end-to-end solution". They carry no information and read as marketing.

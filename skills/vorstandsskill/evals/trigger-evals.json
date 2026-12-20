@@ -1,0 +1,85 @@
+{
+  "skill_name": "vorstandsskill",
+  "queries": [
+    {
+      "query": "Schreibe eine Executive Summary für den Vorstand in einfacher Sprache, so dass ein Zwölfjähriger sie versteht.",
+      "should_trigger": true
+    },
+    {
+      "query": "Erklär unser Produkt für einen Kunden: welche Varianten gibt es, was kann jede, und was ist der Vorteil?",
+      "should_trigger": true
+    },
+    {
+      "query": "Fass den aktuellen Stand für die Geschäftsführung zusammen, jede Zahl mit Quelle aus dem Repo.",
+      "should_trigger": true
+    },
+    {
+      "query": "erklär das mal mit einer grafik für die vertriebsunterlage, so ein einfaches diagramm im stil des dokuments",
+      "should_trigger": true
+    },
+    {
+      "query": "Mach einen Partner-Leitfaden für das Ausrollen beim Kunden, Schritt für Schritt mit Prüfpunkten.",
+      "should_trigger": true
+    },
+    {
+      "query": "Write a one-page CEO summary of our product family in plain language, every claim traceable to a source, and add a simple diagram in the document's own style.",
+      "should_trigger": true
+    },
+    {
+      "query": "Wir brauchen eine Entscheidungsvorlage für den Eigentümer: Optionen, Empfehlung, Risiko, was er entscheiden muss.",
+      "should_trigger": true
+    },
+    {
+      "query": "Ich muss dem Betriebsrat erklären, warum die Daten auf dem Rechner bleiben. Bitte einfach formuliert, keine Fachbegriffe, mit Belegen aus dem Repo.",
+      "should_trigger": true
+    },
+    {
+      "query": "Kannst du das produkt so erklären, dass es auch jemand ohne technik versteht? Als kurzes Dokument mit Quellen.",
+      "should_trigger": true
+    },
+    {
+      "query": "Make a CTO brief for the management from our repo facts: shipped vs in development, evidence, open risks, with sources.",
+      "should_trigger": true
+    },
+    {
+      "query": "Schreib Unit-Tests für den Parser in src/detect.ts und lass sie laufen.",
+      "should_trigger": false
+    },
+    {
+      "query": "Refaktoriere die Funktion resolveConfig in mehrere kleinere Funktionen und entferne Duplikate.",
+      "should_trigger": false
+    },
+    {
+      "query": "Verfasse ein ADR für die Entscheidung, auf SQLite statt Postgres zu setzen.",
+      "should_trigger": false
+    },
+    {
+      "query": "Übersetze diese Readme-Absätze ins Französische.",
+      "should_trigger": false
+    },
+    {
+      "query": "Schreib eine Pressemitteilung zum Release unseres neuen Produkts für die Fachpresse.",
+      "should_trigger": false
+    },
+    {
+      "query": "Entwirf eine Landing-Page für das Produkt mit Hero-Section, Feature-Grid und Call-to-Action.",
+      "should_trigger": false
+    },
+    {
+      "query": "Formuliere den Impressum-Rechtstext und die Datenschutzerklärung für die Website.",
+      "should_trigger": false
+    },
+    {
+      "query": "Baue ein Dashboard im Repo, das die Testzahlen und den Release-Status als Charts anzeigt.",
+      "should_trigger": false
+    },
+    {
+      "query": "Fass dieses Paper über Angriffserkennung auf personenbezogene Daten in drei Absätzen zusammen.",
+      "should_trigger": false
+    },
+    {
+      "query": "Finde den Bug, der beim Einfügen von Texten mit Umlauten die Ersetzung überspringt.",
+      "should_trigger": false
+    }
+  ]
+}

@@ -19,6 +19,7 @@ read, and that a sceptical manager can check.
 | Users and why they buy | Who can use it, why, what they gain |
 | Confidentiality / offline operation | Why the data never leaves, and what that means for works councils and audits |
 | Evidence discipline | Every number, date and status points at a source file |
+| Plain-language graphics | One explanatory SVG per idea, in the document's language and style |
 
 See the worked example: [`skills/vorstandsskill/assets/beispiel-executive-summary.md`](skills/vorstandsskill/assets/beispiel-executive-summary.md)
 (fictional product, German; the skill writes in any language the requester asks for).
@@ -87,19 +88,23 @@ skills/vorstandsskill/
 │   ├── belegregeln.md                   # sources, status wording, claim narrowing
 │   ├── dokumenttypen.md                 # document types: audience, length, sections
 │   └── agenten-portabilitaet.md         # install paths, adaptation, contribution
+├── scripts/                             # check-svg-labels.mjs, check-output.mjs (optional Node)
 ├── assets/
-│   └── beispiel-executive-summary.md    # finished example (fictional product)
+│   ├── beispiel-executive-summary.md    # finished example (fictional product)
+│   └── beispiel-grafik.svg              # example plain-language flow graphic
 └── evals/
-    └── evals.json                       # 5 test prompts with verifiable expectations
+    ├── evals.json                       # 9 test prompts with verifiable expectations
+    └── trigger-evals.json               # 20 trigger test queries (10 should, 10 should-not)
 ```
 
-No tools, no network, no binaries: the skill is instructions plus references, so it behaves
-identically in OpenCode, Claude Code, Codex, GitHub Copilot and any agent that reads
-`SKILL.md`.
+The core is instructions plus references and needs no tools, no network, no binaries — it
+behaves identically in OpenCode, Claude Code, Codex, GitHub Copilot and any agent that reads
+`SKILL.md`. Two optional Node scripts add mechanical label and output checks; without Node,
+the skill degrades gracefully.
 
 ## Evals
 
-`skills/vorstandsskill/evals/evals.json` holds five realistic requests, each with a fact
+`skills/vorstandsskill/evals/evals.json` holds nine realistic requests, each with a fact
 sheet and verifiable expectations (variants covered, advantages stated, statuses correct,
 sources present, no invented numbers, no disclaimer sections).
 
@@ -117,11 +122,14 @@ where the facts live, your house style, and one finished example document. Detai
 
 Apache License 2.0 — see [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
-The method (plain-language management documents built from verified repository facts) comes
-from the documentation practice of Privacy Guardrail Enterprise at DFKI. The skill itself is
+The method (plain-language management documents built from verified repository facts) was
+shaped in the documentation practice of the Privacy Guardrail Enterprise project, which
+builds on an original browser extension developed at DFKI (see NOTICE). The skill itself is
 product-neutral: it contains no company names, no product names, no internal figures and no
 roadmap states. The bundled example uses a fictional product.
 
 ## Changelog
 
 - **0.1.0** — initial release: SKILL.md, four references, one worked example, five evals.
+- **0.2.0** — plain-language SVG graphics (Phase 4b), `scripts/check-svg-labels.mjs`, sixth eval (graphics).
+- **1.0.0** — 2026-12-20: consistency fixes (tool-free core, optional Node scripts), `scripts/check-output.mjs`, three adversarial evals (missing facts, conflicting sources, English request), trigger-eval set, English jargon table, decision-memo document type, CI workflow. First partner-ready release.

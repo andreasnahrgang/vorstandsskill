@@ -17,7 +17,7 @@ vorstandsskill/
 Rules that keep it portable:
 
 - `SKILL.md` stays under ~250 lines. Longer material goes into `references/`.
-- No tool calls, no shell commands, no network access, no binaries. The skill is instructions.
+- No mandatory tools, no shell commands, no network access, no binaries: the core is instructions. Two optional Node scripts add mechanical checks; the skill degrades gracefully without Node.
 - No agent-specific extensions: no plugin APIs, no proprietary frontmatter keys, no hooks.
 - Paths inside the skill are relative to the skill directory.
 
@@ -113,3 +113,4 @@ The skill writes documents. It does not:
 - replace legal, tax or security review
 - produce binary formats (PDF, DOCX) itself — the surrounding environment converts the
   Markdown with whatever tool it already has
+- When the environment provides a PDF tool (for example a PDF MCP server), the skill may use it to render the final document.
