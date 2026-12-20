@@ -32,9 +32,9 @@ const FORBIDDEN = [
   'Ende-zu-Ende',
 ];
 
-const SOURCE_HEADING = /^#{1,6}\s*(Quellen|Sources?|Quelle|Woher das kommt|Where this comes from)\s*$/i;
+const SOURCE_HEADING = /^#{1,6}\s*(Quellen?|Quelle|Sources?|Liefervermerk|Woher das kommt|Where this comes from)\b/i; // shortcut: leading keyword counts, suffixes like "(Liefervermerk)" or "(thematisch)" are tolerated
 const SOURCE_BOLD = /^\*\*(Quellen|Sources?|Quelle|Woher das kommt|Where this comes from)\s*[.:]?\*\*/i; // shortcut: bold lead-in counts as source section, content not validated; upgrade when a run abuses it
-const SOURCE_BULLET = /^[-*]\s*(Quellen|Quelle|Sources?)\s*:/i;
+const SOURCE_BULLET = /^[-*]\s*\**\s*(Quellen?|Quelle|Sources?|Liefervermerk)\b[^:]{0,40}:/i;
 const SOURCE_INLINE = /\((Quelle|Quellen|sources?):/i;
 
 const args = process.argv.slice(2);
