@@ -74,6 +74,12 @@ function check(file) {
         const spanTag = `<tspan${span[1]}>`;
         const label = (span[2] ?? '').trim();
         if (!label) continue;
+        // shortcut: a tspan without x keeps running after the previous text (sequential
+        // layout), which this checker cannot model; require x on every tspan instead
+        if (attr(spanTag, 'x', null) === null) {
+          warnings.push(`${file}: tspan "${label}" has no x; sequential layout not modeled - set x`);
+          continue;
+        }
         // inherit attributes from <text> when the tspan does not set them
         const inherited = `${spanTag.slice(0, -1)} ${textTag}`;
         report(inherited, label);
