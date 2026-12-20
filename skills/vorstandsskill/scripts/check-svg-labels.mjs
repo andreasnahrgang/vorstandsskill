@@ -27,6 +27,7 @@ function check(file) {
   const viewBox = (svg.match(/viewBox="([^"]+)"/)?.[1] ?? '').split(/\s+/).map(Number);
   const root = svg.match(/<svg[^>]*>/)?.[0] ?? '';
   const viewWidth = Number.isFinite(viewBox[2]) ? viewBox[2] : num(root, 'width', 0);
+  const viewHeight = Number.isFinite(viewBox[3]) ? viewBox[3] : num(root, 'height', 0);
   const rects = [...svg.matchAll(/<rect\b[^>]*>/g)].map(([tag]) => ({
     x: num(tag, 'x', 0),
     y: num(tag, 'y', 0),
@@ -35,6 +36,15 @@ function check(file) {
   }));
 
   const warnings = [];
+  // every box must sit inside the viewBox, otherwise in-box labels pass unchecked
+  for (const rect of rects) {
+    if (viewWidth > 0 && viewHeight > 0 &&
+        (rect.x + rect.width > viewWidth || rect.y + rect.height > viewHeight)) {
+      warnings.push(
+        `${file}: rect at ${rect.x},${rect.y} (${rect.width}x${rect.height}) exceeds the ${viewWidth}x${viewHeight} viewBox`,
+      );
+    }
+  }
   const report = (tag, label) => {
     const x = num(tag, 'x', 0);
     const y = num(tag, 'y', 0);
@@ -46,12 +56,12 @@ function check(file) {
     const box = rects.find(
       (rect) => y >= rect.y && y <= rect.y + rect.height && x >= rect.x && x <= rect.x + rect.width,
     );
-    if (box) {
-      if (left < box.x + PADDING / 2 || right > box.x + box.width - PADDING / 2) {
-        warnings.push(`${file}: "${label}" (~${Math.round(width)}px) overflows its ${box.width}px box`);
-      }
-    } else if (viewWidth > 0 && (left < 0 || right > viewWidth)) {
+    // labels must fit the canvas even when they sit inside a box
+    if (viewWidth > 0 && (left < 0 || right > viewWidth)) {
       warnings.push(`${file}: "${label}" (~${Math.round(width)}px) exceeds the ${viewWidth}px canvas`);
+    }
+    if (box && (left < box.x + PADDING / 2 || right > box.x + box.width - PADDING / 2)) {
+      warnings.push(`${file}: "${label}" (~${Math.round(width)}px) overflows its ${box.width}px box`);
     }
   };
 
